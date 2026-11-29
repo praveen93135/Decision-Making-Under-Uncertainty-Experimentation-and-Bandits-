@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "baseline_runs_per_policy": 200,
+  "horizon": 10000,
+  "baseline_trajectories": 800,
+  "stress_trajectories": 3200,
+  "unique_baseline_rng_seed_paths": 1600,
+  "uniform_expected": 170.00000000000009,
+  "uniform_mean": 170.01662500001032,
+  "uniform_ci": [
+    169.86181625055985,
+    170.1714337494608
+  ],
+  "checks": [
+    "simulator endpoints, seeds and validation",
+    "baseline curves and mean CIs",
+    "eight full zero-delay replays",
+    "all stress regret values independently recomputed",
+    "time-dependent best arm after switch",
+    "shown versus revealed per-arm counts",
+    "stress summary, selection fractions and paired CIs",
+    "Task 3 numerical checkpoints",
+    "report and figure files present"
+  ]
+}

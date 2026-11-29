@@ -1,0 +1,32 @@
+{
+  "rates": [
+    0.02,
+    0.025,
+    0.03,
+    0.04,
+    0.05
+  ],
+  "horizon": 10000,
+  "runs": 200,
+  "master_seed": 42,
+  "epsilon": 0.1,
+  "seed_hierarchy": "master -> policy (listed order) -> run -> simulator, policy",
+  "policy_order": [
+    "Uniform A/B/n",
+    "Epsilon-greedy (epsilon=0.1)",
+    "UCB1",
+    "Thompson Sampling"
+  ],
+  "numpy_version": "2.5.5",
+  "matplotlib_version": "3.11.2",
+  "ci": "mean +/- 1.96 * sample std (ddof=1) / sqrt(runs); pointwise",
+  "all_trajectories_nondecreasing": true,
+  "uniform_check": {
+    "theoretical_final_regret": 170.00000000000009,
+    "observed_final_regret": 170.0166250000102,
+    "difference": 0.016625000010122903,
+    "theoretical_standard_error_of_mean": 0.0761577310586391,
+    "difference_in_standard_errors": 0.21829694476220893,
+    "expectation_inside_observed_95_percent_ci": true
+  }
+}

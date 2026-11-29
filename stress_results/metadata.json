@@ -1,0 +1,57 @@
+{
+  "horizon": 10000,
+  "runs": 200,
+  "seed": 42,
+  "conditions": {
+    "switch": {
+      "rates": [
+        0.02,
+        0.025,
+        0.03,
+        0.04,
+        0.05
+      ],
+      "delay": 0,
+      "switch": true
+    },
+    "delay120": {
+      "rates": [
+        0.02,
+        0.025,
+        0.03,
+        0.04,
+        0.05
+      ],
+      "delay": 120,
+      "switch": false
+    },
+    "wide": {
+      "rates": [
+        0.02,
+        0.02,
+        0.02,
+        0.03,
+        0.04
+      ],
+      "delay": 0,
+      "switch": false
+    },
+    "close": {
+      "rates": [
+        0.02,
+        0.02,
+        0.02,
+        0.03,
+        0.031
+      ],
+      "delay": 0,
+      "switch": false
+    }
+  },
+  "numpy_version": "2.5.5",
+  "epsilon": 0.1,
+  "delay_rule": "reveal before t+120; delay=0 update after t",
+  "streams": "same master/policy/run/simulator-policy hierarchy across paired conditions",
+  "ucb_clock": "visitor number; denominators use revealed outcomes",
+  "implementation_version": 1
+}
