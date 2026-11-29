@@ -1,4 +1,4 @@
-# Problem C — Decision-Making Under Uncertainty
+# Decision-Making Under Uncertainty
 
 **Submission:** [Final report (PDF, 3 pages)](submission/report.pdf) · [Five-minute walkthrough](walkthrough.md)
 
