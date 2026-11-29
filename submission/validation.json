@@ -1,0 +1,25 @@
+{
+  "clean_environment": "Python 3.12, new virtual environment, pinned requirements",
+  "quick_start": [
+    "python3 -m venv .venv",
+    ".venv/bin/python -m pip install -r requirements.txt",
+    ".venv/bin/python demo_policies.py"
+  ],
+  "quick_start_passed": true,
+  "unit_tests_passed": 7,
+  "saved_data_audit_passed": true,
+  "portable_regeneration": [
+    "task3_analysis.py",
+    "stress_experiments.py --reuse",
+    "build_submission.py"
+  ],
+  "portability_guard": "Python filesystem audit denies home-directory reads and external subprocess launches",
+  "local_course_pdf_or_research_pdf_used": false,
+  "pdf_pages_verified_with_pdfinfo": 3,
+  "all_pdf_pages_visually_inspected": true,
+  "full_experiments_rerun_for_this_submission": false,
+  "identical_clean_rebuild": {
+    "submission/report.pdf": true,
+    "submission/baseline_comparison.png": true
+  }
+}

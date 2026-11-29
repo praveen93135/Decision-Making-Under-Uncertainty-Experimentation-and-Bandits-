@@ -1,0 +1,14 @@
+{
+  "pdf_pages": 3,
+  "walkthrough_spoken_words": 607,
+  "walkthrough_all_words": 641,
+  "word_count_rule": "whitespace-separated words; spoken count excludes headings and bracketed plot cues",
+  "numeric_checks": "baseline and stress values checked against raw archives; cited walkthrough values checked",
+  "inputs_sha256": {
+    "baseline_results/summary.csv": "8a169f2f8eba5d2dea50d55c5dbddbf8521e7e55686fb9368f7852f6c41de8dd",
+    "baseline_results/metadata.json": "62d7b01c1ff4fec05d5c31cc5e78d7faf3665e77b2fdce183acf47ba5f6b510b",
+    "stress_results/summary.csv": "30e7cbcc920cba5b34c4fce810fc084d50d4e14137793da91a1bd77554529a37",
+    "stress_results/paired_differences.csv": "61a23418bbe596946a947df2a2b570208dbfdc034910f92b6e3c5196e244b6a6",
+    "walkthrough.md": "be10dbede934cf4a025dee4d85df1322efa1b8e25e2a0444de04012977e901e6"
+  }
+}
