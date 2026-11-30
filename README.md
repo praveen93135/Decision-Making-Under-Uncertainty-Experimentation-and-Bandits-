@@ -58,4 +58,6 @@ Regret is measured in **expected conversions lost**. Bands are pointwise 95% con
 
 **Scope:** Tasks 1–6 are complete, including the one-page product-manager recommendation. Optional contextual LinUCB remains pending.
 
+**Submission verification:** [Final checks](submission/final_checks.json) record the clean-environment demo, seven passing tests, saved-data audit, and portable report regeneration. The report has 3 pages, the memo has 1 page, and the walkthrough has 607 spoken words (641 including headings and plot cues). Both PDFs were rendered and visually checked; all submission links point to tracked files.
+
 Virtual environments, bytecode, caches, and the course PDF are excluded from Git. Research references use public URLs; simulation data, plots, and project-authored reports are retained.

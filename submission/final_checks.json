@@ -1,0 +1,93 @@
+{
+  "status": "PASS",
+  "verified_date": "2026-11-30",
+  "source_artifacts_commit": "a8aab20e63479d8cb7ca20d75988d815f9a590bd",
+  "source_snapshot_files_verified_against_git_blobs": 53,
+  "clean_environment": {
+    "python": "3.12",
+    "new_virtual_environment": true,
+    "requirements": "requirements.txt",
+    "installation": "Pinned requirements installed using a temporary wheel cache",
+    "quick_start_passed": true
+  },
+  "tested_commands": [
+    "python3 -m venv .venv",
+    ".venv/bin/python -m pip install -r requirements.txt",
+    ".venv/bin/python demo_policies.py",
+    ".venv/bin/python -m unittest test_baseline_experiment.py test_stress_experiments.py",
+    ".venv/bin/python audit_tasks.py",
+    ".venv/bin/python task3_analysis.py",
+    ".venv/bin/python stress_experiments.py --horizon 10000 --runs 200 --seed 42 --workers 4 --reuse",
+    ".venv/bin/python build_submission.py",
+    ".venv/bin/python build_memo.py"
+  ],
+  "unit_tests_passed": 7,
+  "saved_data_audit": {
+    "status": "PASS",
+    "baseline_runs_per_policy": 200,
+    "horizon": 10000,
+    "baseline_trajectories": 800,
+    "stress_trajectories": 3200,
+    "unique_baseline_rng_seed_paths": 1600,
+    "uniform_expected": 170.00000000000009,
+    "uniform_mean": 170.01662500001032,
+    "uniform_ci": [
+      169.86181625055985,
+      170.1714337494608
+    ],
+    "checks": [
+      "simulator endpoints, seeds and validation",
+      "baseline curves and mean CIs",
+      "eight full zero-delay replays",
+      "all stress regret values independently recomputed",
+      "time-dependent best arm after switch",
+      "shown versus revealed per-arm counts",
+      "stress summary, selection fractions and paired CIs",
+      "Task 3 numerical checkpoints",
+      "report and figure files present"
+    ]
+  },
+  "full_experiments_rerun_for_finalization": false,
+  "portable_regeneration": {
+    "passed": true,
+    "guard": "Denied home-directory filesystem access, network connections, and external process launches during audit and regeneration",
+    "external_course_or_research_pdf_used": false,
+    "byte_identical_outputs": [
+      "submission/report.pdf",
+      "submission/baseline_comparison.png",
+      "recommendation_memo.pdf"
+    ]
+  },
+  "documents": {
+    "report_pages": 3,
+    "memo_pages": 1,
+    "page_count_tool": "pdfinfo",
+    "all_four_pdf_pages_rendered_and_visually_checked": true,
+    "walkthrough_spoken_words": 607,
+    "walkthrough_all_words": 641,
+    "word_count_rule": "Whitespace-separated words; spoken count excludes headings and bracketed plot cues",
+    "memo_includes_equal_split_test_scenario_and_reason": true
+  },
+  "privacy_review": {
+    "scope": "Tracked source, configuration, generated reports, PDF text and artifact names",
+    "credentials_or_personal_paths_found": false,
+    "virtual_environment_bytecode_course_pdf_or_downloaded_paper_tracked": false,
+    "repository_local_author_email": "224918835+praveen93135@users.noreply.github.com",
+    "global_git_configuration_changed": false
+  },
+  "deliverable_paths": [
+    "submission/report.pdf",
+    "walkthrough.md",
+    "recommendation_memo.pdf"
+  ],
+  "artifact_sha256": {
+    "submission/report.pdf": "3972c657922b455389dceb2e4509bf8bef660771149629a63822382a0d746d3f",
+    "submission/baseline_comparison.png": "f983f0f7971db264f2e0553123ae64fe58261bd3dcf9f462461a1ac49a46ca24",
+    "walkthrough.md": "be10dbede934cf4a025dee4d85df1322efa1b8e25e2a0444de04012977e901e6",
+    "recommendation_memo.pdf": "ccb66b04aa66dcf1cc625c1c5ea9ff549f175609ee8d4e4bdc82cd8d40897436"
+  },
+  "project_status": {
+    "tasks_1_through_6": "complete",
+    "optional_contextual_linucb": "pending"
+  }
+}
