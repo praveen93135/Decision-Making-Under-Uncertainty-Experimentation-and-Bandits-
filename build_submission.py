@@ -31,7 +31,8 @@ def summary(values):
 
 
 class Page:
-    def __init__(self, number, title, subtitle):
+    def __init__(self, number, title, subtitle, total=3,
+                 footer='Stationary baseline and controlled stress experiments'):
         self.fig = plt.figure(figsize=(8.27, 11.69), facecolor='white')
         self.y = 785
         self.artists = []
@@ -40,8 +41,8 @@ class Page:
         self.line(title, 21, '#153a52', bold=True)
         self.line(subtitle, 10, '#52616b')
         self.y -= 12
-        self.fig.text(.075, .035, 'Stationary baseline and controlled stress experiments', fontsize=8, color='#52616b')
-        self.fig.text(.925, .035, f'{number} / 3', ha='right', fontsize=8, color='#52616b')
+        self.fig.text(.075, .035, footer, fontsize=8, color='#52616b')
+        self.fig.text(.925, .035, f'{number} / {total}', ha='right', fontsize=8, color='#52616b')
 
     def line(self, text, size=10.5, color='#202a31', bold=False):
         a = self.fig.text(.075, self.y/(11.69*72), text, va='top', fontsize=size,
@@ -286,7 +287,7 @@ def main():
         page.paragraph('These simulations test decision rules, not real-world causal lift; user heterogeneity '
                        'and dependence are omitted. Chapelle and Li use a different Chernoff UCB index, '
                        'larger horizons and batched updates [1], so this is not a replication. '
-                       'Task 6’s product-manager memo and optional LinUCB remain pending.',size=10)
+                       'Task 6 is covered by the separate recommendation memo; optional LinUCB remains pending.',size=10)
         page.paragraph('[1] Chapelle & Li (2011). An Empirical Evaluation of Thompson Sampling. NeurIPS 24, '
                        'Section 2 / Algorithm 2; Section 3 / Figure 1. [2] Auer, Cesa-Bianchi & Fischer (2002). '
                        'Finite-time Analysis of the Multiarmed Bandit Problem. Machine Learning 47:235–256, '
